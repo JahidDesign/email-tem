@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>Activate Your Account</title>
+  <style>
+    body { margin:0; padding:0; background-color:#f3f4f6; font-family:-apple-system,BlinkMacSystemFont,'Segoe UI',Roboto,Helvetica,Arial,sans-serif; }
+    table { border-spacing:0; }
+    img { border:0; max-width:100%; display:block; }
+    .container { width:600px; max-width:600px; }
+    .p-24 { padding:24px; }
+    .btn { display:inline-block; padding:12px 24px; border-radius:999px; font-size:14px; font-weight:600; text-decoration:none; }
+    .btn-primary { background-color:#4f46e5; color:#ffffff; }
+    .btn-success { background-color:#16a34a; color:#ffffff; }
+    .btn-danger { background-color:#dc2626; color:#ffffff; }
+    .btn-warning { background-color:#f97316; color:#ffffff; }
+    .btn-info { background-color:#0284c7; color:#ffffff; }
+    @media only screen and (max-width:600px) {
+      .container { width:100% !important; }
+      .p-24 { padding:16px !important; }
+      .text-center-sm { text-align:center !important; }
+      .full-width-sm { width:100% !important; display:block !important; }
+    }
+  </style>
+</head>
+<body>
+  <span style="display:none !important; visibility:hidden; opacity:0; color:transparent; height:0; width:0; overflow:hidden;">Activate your Webmakers account in one click</span>
+  <table role="presentation" cellpadding="0" cellspacing="0" width="100%">
+    <tr>
+      <td align="center" style="padding:24px;">
+        <table role="presentation" cellpadding="0" cellspacing="0" class="container" style="background-color:#ffffff; border-radius:16px; overflow:hidden;">
+          <!-- Header -->
+          <tr>
+            <td style="background-color:#111827; padding:20px 24px;">
+              <table role="presentation" width="100%">
+                <tr>
+                  <td class="text-center-sm" style="color:#f9fafb; font-size:18px; font-weight:600;">
+                    Webmakers Limited
+                  </td>
+                  <td class="text-center-sm" align="right" style="color:#9ca3af; font-size:12px;">
+                    Activate Your Account
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+          <!-- Body -->
+          <tr>
+            <td class="p-24" style="padding:24px;">
+              
+              <h1 style="margin:0 0 12px; font-size:20px; color:#111827;">Activate your account</h1>
+              <p style="margin:0 0 12px; font-size:14px; color:#4b5563; line-height:1.6;">
+                Hi {{name}}, to keep your account secure we need to verify your email address.
+              </p>
+              <p style="margin:0 0 20px; font-size:14px; color:#4b5563; line-height:1.6;">
+                Click the button below to activate your account. This link will expire in <strong>24 hours</strong>.
+              </p>
+              <table role="presentation" cellpadding="0" cellspacing="0" style="margin-bottom:16px;">
+                <tr>
+                  <td>
+                    <a href="{{activation_url}}" class="btn btn-success">
+                      Activate Account
+                    </a>
+                  </td>
+                </tr>
+              </table>
+              <p style="margin:0; font-size:12px; color:#6b7280; line-height:1.6;">
+                Didn’t create an account? You can safely ignore this email.
+              </p>
+    
+            </td>
+          </tr>
+          <!-- Footer -->
+          <tr>
+            <td style="background-color:#f3f4f6; padding:16px 24px;">
+              <table role="presentation" width="100%">
+                <tr>
+                  <td style="font-size:11px; color:#6b7280;">
+                    © {{year}} Webmakers Limited. All rights reserved.
+                  </td>
+                  <td align="right" class="text-center-sm" style="font-size:11px; color:#9ca3af;">
+                    <a href="{{unsubscribe_url}}" style="color:#4f46e5; text-decoration:none;">Unsubscribe</a>
+                  </td>
+                </tr>
+              </table>
+            </td>
+          </tr>
+        </table>
+      </td>
+    </tr>
+  </table>
+</body>
+</html>
